@@ -70,7 +70,7 @@ The small summary outputs (text tables and summary JSON files) are kept in `resu
 
 ## Licence
 
-To be chosen by the author before the first release.
+MIT. See the LICENSE file.
 
 ## Citation
 
