@@ -1,0 +1,79 @@
+=== clin rounds 1
+  extra 1-2: 0.0474 (-3.94 to 4.57) mean 0.151; P>0 0.516; P>1 0.293; P<-1 0.268
+  extra 3-1: 1.07 (-3.49 to 7.95) mean 1.46; P>0 0.700; P>1 0.512; P<-1 0.150
+  extra 3-2: 1.33 (-1.56 to 6.33) mean 1.61; P>0 0.784; P>1 0.560; P<-1 0.057
+  extra 4-1: 0.0781 (-5.75 to 5.52) mean 0.0395; P>0 0.511; P>1 0.382; P<-1 0.343
+  averted 1-2: -0.298 (-2.01 to 1.47) mean -0.289; P>0 0.342; P>0.5 0.163; P<-0.5 0.403
+  averted 3-1: -0.23 (-1.82 to 1.23) mean -0.24; P>0 0.371; P>0.5 0.149; P<-0.5 0.339
+  averted 3-2: -0.481 (-1.79 to 0.459) mean -0.529; P>0 0.157; P>0.5 0.021; P<-0.5 0.489
+  averted 4-1: -0.411 (-2.25 to 1.38) mean -0.401; P>0 0.320; P>0.5 0.161; P<-0.5 0.457
+  averted_tpt 1-2: 0.932 (-1.23 to 4.65) mean 1.12; P>0 0.789; P>0.5 0.640; P<-0.5 0.093
+  averted_tpt 3-1: -1.42 (-5.28 to 0.462) mean -1.65; P>0 0.071; P>0.5 0.023; P<-0.5 0.816
+  averted_tpt 3-2: -0.481 (-1.79 to 0.459) mean -0.529; P>0 0.157; P>0.5 0.021; P<-0.5 0.489
+  averted_tpt 4-1: -1.6 (-5.61 to 0.805) mean -1.81; P>0 0.096; P>0.5 0.046; P<-0.5 0.820
+  yield_per_1000 1-2: 10.3 (2.72 to 22.6) mean 10.9; P>0 0.997; P>1 0.996; P<-1 0.001
+  yield_per_1000 3-1: -12.6 (-25.8 to -5.86) mean -13.4; P>0 0.000; P>1 0.000; P<-1 1.000
+  yield_per_1000 3-2: -1.98 (-7.25 to -0.545) mean -2.5; P>0 0.000; P>1 0.000; P<-1 0.860
+  fp_per_extra 1-2: -17.5 (-82.5 to -1.96) mean -24; P>0 0.003; P>5 0.000; P<-5 0.908
+  fp_per_extra 3-1: 556 (184 to 1.77e+03) mean 666; P>0 1.000; P>5 1.000; P<-5 0.000
+  fp_per_extra 3-2: 534 (171 to 1.69e+03) mean 642; P>0 1.000; P>5 1.000; P<-5 0.000
+  MCSE 1 extra: median 2.93 mcse 0.056; 2.5pct mcse 0.044; 97.5pct mcse 0.312; mean mcse 0.055
+  MCSE 1 averted: median 1.15 mcse 0.018; 2.5pct mcse 0.013; 97.5pct mcse 0.074; mean mcse 0.020
+  MCSE 2 extra: median 2.97 mcse 0.049; 2.5pct mcse 0.054; 97.5pct mcse 0.237; mean mcse 0.047
+  MCSE 2 averted: median 1.51 mcse 0.025; 2.5pct mcse 0.017; 97.5pct mcse 0.112; mean mcse 0.020
+  MCSE 3 extra: median 4.32 mcse 0.103; 2.5pct mcse 0.069; 97.5pct mcse 0.334; mean mcse 0.082
+  MCSE 3 averted: median 0.968 mcse 0.023; 2.5pct mcse 0.014; 97.5pct mcse 0.058; mean mcse 0.016
+  MCSE 4 extra: median 3.18 mcse 0.081; 2.5pct mcse 0.097; 97.5pct mcse 0.204; mean mcse 0.060
+  MCSE 4 averted: median 0.786 mcse 0.027; 2.5pct mcse 0.017; 97.5pct mcse 0.099; mean mcse 0.019
+=== clin rounds 2
+  extra 1-2: 0.0474 (-3.94 to 4.57) mean 0.151; P>0 0.516; P>1 0.293; P<-1 0.268
+  extra 3-1: 4.57 (-1.25 to 15.7) mean 5.31; P>0 0.934; P>1 0.865; P<-1 0.030
+  extra 3-2: 4.83 (0.331 to 14.3) mean 5.46; P>0 0.986; P>1 0.932; P<-1 0.001
+  extra 4-1: 0.0781 (-5.75 to 5.52) mean 0.0395; P>0 0.511; P>1 0.382; P<-1 0.343
+  averted 1-2: -0.298 (-2.01 to 1.47) mean -0.289; P>0 0.342; P>0.5 0.163; P<-0.5 0.403
+  averted 3-1: 0.604 (-1.17 to 3.2) mean 0.743; P>0 0.761; P>0.5 0.541; P<-0.5 0.104
+  averted 3-2: 0.364 (-0.959 to 2.3) mean 0.454; P>0 0.684; P>0.5 0.436; P<-0.5 0.105
+  averted 4-1: -0.411 (-2.25 to 1.38) mean -0.401; P>0 0.320; P>0.5 0.161; P<-0.5 0.457
+  averted_tpt 1-2: 0.932 (-1.23 to 4.65) mean 1.12; P>0 0.789; P>0.5 0.640; P<-0.5 0.093
+  averted_tpt 3-1: -0.576 (-4.18 to 2.27) mean -0.665; P>0 0.326; P>0.5 0.203; P<-0.5 0.523
+  averted_tpt 3-2: 0.364 (-0.959 to 2.3) mean 0.454; P>0 0.684; P>0.5 0.436; P<-0.5 0.105
+  averted_tpt 4-1: -1.6 (-5.61 to 0.805) mean -1.81; P>0 0.096; P>0.5 0.046; P<-0.5 0.820
+  yield_per_1000 3-1: -12.6 (-25.8 to -5.87) mean -13.4; P>0 0.000; P>1 0.000; P<-1 1.000
+  yield_per_1000 3-2: -1.99 (-7.26 to -0.551) mean -2.51; P>0 0.000; P>1 0.000; P<-1 0.862
+  fp_per_extra 3-1: 610 (204 to 1.92e+03) mean 732; P>0 1.000; P>5 1.000; P<-5 0.000
+  fp_per_extra 3-2: 592 (190 to 1.87e+03) mean 708; P>0 1.000; P>5 1.000; P<-5 0.000
+  MCSE 1 extra: median 2.93 mcse 0.057; 2.5pct mcse 0.043; 97.5pct mcse 0.303; mean mcse 0.055
+  MCSE 1 averted: median 1.15 mcse 0.018; 2.5pct mcse 0.014; 97.5pct mcse 0.075; mean mcse 0.020
+  MCSE 2 extra: median 2.97 mcse 0.047; 2.5pct mcse 0.050; 97.5pct mcse 0.258; mean mcse 0.047
+  MCSE 2 averted: median 1.51 mcse 0.022; 2.5pct mcse 0.018; 97.5pct mcse 0.112; mean mcse 0.020
+  MCSE 3 extra: median 7.88 mcse 0.180; 2.5pct mcse 0.168; 97.5pct mcse 0.500; mean mcse 0.140
+  MCSE 3 averted: median 1.87 mcse 0.039; 2.5pct mcse 0.023; 97.5pct mcse 0.096; mean mcse 0.031
+  MCSE 4 extra: median 3.18 mcse 0.076; 2.5pct mcse 0.096; 97.5pct mcse 0.207; mean mcse 0.060
+  MCSE 4 averted: median 0.786 mcse 0.027; 2.5pct mcse 0.016; 97.5pct mcse 0.097; mean mcse 0.019
+=== clin rounds 4
+  extra 1-2: 0.0474 (-3.94 to 4.57) mean 0.151; P>0 0.516; P>1 0.293; P<-1 0.268
+  extra 3-1: 9.77 (1.13 to 26.6) mean 10.9; P>0 0.995; P>1 0.977; P<-1 0.002
+  extra 3-2: 10.1 (2.46 to 24.8) mean 11; P>0 1.000; P>1 0.999; P<-1 0.000
+  extra 4-1: 0.0781 (-5.75 to 5.52) mean 0.0395; P>0 0.511; P>1 0.382; P<-1 0.343
+  averted 1-2: -0.298 (-2.01 to 1.47) mean -0.289; P>0 0.342; P>0.5 0.163; P<-0.5 0.403
+  averted 3-1: 2.14 (-0.27 to 6.54) mean 2.4; P>0 0.953; P>0.5 0.896; P<-0.5 0.014
+  averted 3-2: 1.94 (0.0752 to 5.64) mean 2.11; P>0 0.979; P>0.5 0.899; P<-0.5 0.004
+  averted 4-1: -0.411 (-2.25 to 1.38) mean -0.401; P>0 0.320; P>0.5 0.161; P<-0.5 0.457
+  averted_tpt 1-2: 0.932 (-1.23 to 4.65) mean 1.12; P>0 0.789; P>0.5 0.640; P<-0.5 0.093
+  averted_tpt 3-1: 0.842 (-2.83 to 5.55) mean 0.994; P>0 0.703; P>0.5 0.582; P<-0.5 0.218
+  averted_tpt 3-2: 1.94 (0.0752 to 5.64) mean 2.11; P>0 0.979; P>0.5 0.899; P<-0.5 0.004
+  averted_tpt 4-1: -1.6 (-5.61 to 0.805) mean -1.81; P>0 0.096; P>0.5 0.046; P<-0.5 0.820
+  yield_per_1000 3-1: -12.6 (-25.8 to -5.87) mean -13.5; P>0 0.000; P>1 0.000; P<-1 1.000
+  yield_per_1000 3-2: -2 (-7.28 to -0.558) mean -2.52; P>0 0.000; P>1 0.000; P<-1 0.865
+  fp_per_extra 3-1: 735 (241 to 2.3e+03) mean 876; P>0 1.000; P>5 1.000; P<-5 0.000
+  fp_per_extra 3-2: 716 (231 to 2.23e+03) mean 852; P>0 1.000; P>5 1.000; P<-5 0.000
+  MCSE 1 extra: median 2.93 mcse 0.056; 2.5pct mcse 0.045; 97.5pct mcse 0.328; mean mcse 0.055
+  MCSE 1 averted: median 1.15 mcse 0.017; 2.5pct mcse 0.014; 97.5pct mcse 0.072; mean mcse 0.020
+  MCSE 2 extra: median 2.97 mcse 0.049; 2.5pct mcse 0.051; 97.5pct mcse 0.232; mean mcse 0.047
+  MCSE 2 averted: median 1.51 mcse 0.024; 2.5pct mcse 0.017; 97.5pct mcse 0.113; mean mcse 0.020
+  MCSE 3 extra: median 13.2 mcse 0.259; 2.5pct mcse 0.276; 97.5pct mcse 0.837; mean mcse 0.214
+  MCSE 3 averted: median 3.43 mcse 0.067; 2.5pct mcse 0.043; 97.5pct mcse 0.148; mean mcse 0.053
+  MCSE 4 extra: median 3.18 mcse 0.079; 2.5pct mcse 0.096; 97.5pct mcse 0.217; mean mcse 0.060
+  MCSE 4 averted: median 0.786 mcse 0.026; 2.5pct mcse 0.016; 97.5pct mcse 0.098; mean mcse 0.019
+unique fraction screened at 4 rounds (1-(1-c)^4): 0.991 (0.942 to 1) mean 0.984
+rounds coverage c_chw: 0.696 (0.509 to 0.891) mean 0.699

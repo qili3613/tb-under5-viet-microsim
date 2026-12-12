@@ -1,0 +1,11 @@
+One-way unit cost analysis, clinical pathway, 1 round a year: median cost per extra child (2023 US dollars) with one unit cost at half and at 1.5 times its drawn value
+unit cost | household low | household high | sentinel low | sentinel high | rounds low | rounds high
+base | 7,204 | 7,204 | 23,377 | 23,377 | 610,826 | 610,826
+ultra | 6,869 | 7,606 | 17,452 | 29,963 | 546,366 | 676,142
+cxr | 7,204 | 7,204 | 23,377 | 23,377 | 610,826 | 610,826
+clin | 6,575 | 7,814 | 20,294 | 26,550 | 510,668 | 707,401
+hh | 6,149 | 8,204 | 23,377 | 23,377 | 610,826 | 610,826
+sent | 7,204 | 7,204 | 23,312 | 23,441 | 610,826 | 610,826
+round | 7,204 | 7,204 | 23,377 | 23,377 | 520,845 | 695,043
+tx | 6,774 | 7,583 | 21,270 | 25,823 | 560,165 | 664,904
+tpt | 5,955 | 8,289 | 23,377 | 23,377 | 610,826 | 610,826

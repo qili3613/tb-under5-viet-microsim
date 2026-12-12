@@ -1,0 +1,193 @@
+outcome | input | PRCC | decile means monotone (sign changes in 9 steps)
+extra, household | c_hci | +0.92 | 1
+extra, household | prev_contacts | +0.92 | 1
+extra, household | f_unrep | -0.86 | 2
+extra, household | k_u5_contacts | +0.76 | 2
+extra, household | p_ref_hh | +0.68 | 2
+extra, household | sens_clin | +0.63 | 4
+extra, household | sens_sym_hh | +0.56 | 4
+extra, household | sens_stool | +0.24 | 2
+extra, household | rho_dep | -0.22 | 4
+extra, household | care_delay_median | -0.20 | 6
+extra, sentinel | inc014 | +0.90 | 1
+extra, sentinel | p_adm_non | +0.89 | 0
+extra, sentinel | f_unrep | -0.83 | 0
+extra, sentinel | share04_inc | +0.64 | 2
+extra, sentinel | p_soc | -0.62 | 3
+extra, sentinel | sens_clin | +0.53 | 4
+extra, sentinel | s_sev | +0.43 | 4
+extra, sentinel | p_wu_sent | +0.42 | 3
+extra, sentinel | sens_stool | +0.34 | 3
+extra, sentinel | p_presump_tb | +0.34 | 5
+extra, sentinel | p_adm_sev | +0.27 | 4
+extra, sentinel | care_delay_median | -0.27 | 4
+extra, sentinel | rho_dep | -0.26 | 3
+extra, rounds | f_unrep | -0.92 | 0
+extra, rounds | inc014 | +0.91 | 0
+extra, rounds | c_chw | +0.79 | 0
+extra, rounds | p_ref | +0.79 | 1
+extra, rounds | share04_inc | +0.65 | 2
+extra, rounds | sens_clin | +0.58 | 3
+extra, rounds | cfr_untx | -0.36 | 5
+extra, rounds | sens_sym | +0.35 | 5
+extra, rounds | sens_stool | +0.25 | 5
+extra, rounds | rho_dep | -0.22 | 3
+extra, private | f_unrep | +0.81 | 1
+extra, private | ppm_mult | +0.77 | 2
+extra, private | inc014 | +0.55 | 3
+extra, private | p_private | +0.36 | 2
+extra, private | p_soc | -0.24 | 3
+extra, private | p_adm_non | -0.24 | 4
+extra, private | share04_inc | +0.22 | 3
+per 1,000 screened, household | prev_contacts | +0.96 | 0
+per 1,000 screened, household | f_unrep | -0.93 | 2
+per 1,000 screened, household | p_ref_hh | +0.81 | 0
+per 1,000 screened, household | sens_clin | +0.74 | 2
+per 1,000 screened, household | sens_sym_hh | +0.70 | 3
+per 1,000 screened, household | sens_stool | +0.35 | 2
+per 1,000 screened, household | rho_dep | -0.30 | 4
+per 1,000 screened, household | inc014 | +0.27 | 4
+per 1,000 screened, household | care_delay_median | -0.23 | 7
+per 1,000 screened, sentinel | adm_rate | -0.94 | 0
+per 1,000 screened, sentinel | inc014 | +0.84 | 1
+per 1,000 screened, sentinel | p_adm_non | +0.82 | 1
+per 1,000 screened, sentinel | f_unrep | -0.73 | 0
+per 1,000 screened, sentinel | share04_inc | +0.55 | 3
+per 1,000 screened, sentinel | p_soc | -0.52 | 6
+per 1,000 screened, sentinel | sens_clin | +0.43 | 5
+per 1,000 screened, sentinel | s_sev | +0.35 | 3
+per 1,000 screened, sentinel | p_wu_sent | +0.34 | 5
+per 1,000 screened, sentinel | p_presump_tb | +0.26 | 3
+per 1,000 screened, sentinel | rho_dep | -0.24 | 2
+per 1,000 screened, sentinel | sens_stool | +0.22 | 3
+per 1,000 screened, sentinel | p_adm_sev | +0.21 | 4
+efficiency difference, sentinel minus household | prev_contacts | -0.94 | 0
+efficiency difference, sentinel minus household | f_unrep | +0.85 | 2
+efficiency difference, sentinel minus household | p_ref_hh | -0.74 | 3
+efficiency difference, sentinel minus household | adm_rate | -0.66 | 2
+efficiency difference, sentinel minus household | sens_sym_hh | -0.62 | 1
+efficiency difference, sentinel minus household | sens_clin | -0.60 | 1
+efficiency difference, sentinel minus household | p_adm_non | +0.32 | 3
+efficiency difference, sentinel minus household | p_soc | -0.29 | 4
+efficiency difference, sentinel minus household | inc014 | +0.24 | 5
+efficiency difference, sentinel minus household | sens_stool | -0.20 | 3
+deaths averted, household with preventive treatment | c_hci | +0.71 | 1
+deaths averted, household with preventive treatment | k_u5_contacts | +0.44 | 1
+deaths averted, household with preventive treatment | prev_contacts | +0.43 | 3
+deaths averted, household with preventive treatment | f_unrep | -0.36 | 3
+deaths averted, household with preventive treatment | spec_sym_hh | +0.30 | 3
+deaths averted, household with preventive treatment | cfr_untx | +0.26 | 4
+deaths averted, household with preventive treatment | p_ref_hh | +0.21 | 3
+deaths averted, sentinel | inc014 | +0.90 | 0
+deaths averted, sentinel | p_adm_non | +0.86 | 1
+deaths averted, sentinel | share04_inc | +0.64 | 3
+deaths averted, sentinel | p_soc | -0.64 | 3
+deaths averted, sentinel | s_sev | +0.59 | 3
+deaths averted, sentinel | f_unrep | -0.58 | 1
+deaths averted, sentinel | sens_clin | +0.56 | 3
+deaths averted, sentinel | care_delay_median | -0.45 | 4
+deaths averted, sentinel | p_wu_sent | +0.43 | 3
+deaths averted, sentinel | cfr_untx | +0.41 | 4
+deaths averted, sentinel | p_adm_sev | +0.39 | 4
+deaths averted, sentinel | sens_stool | +0.37 | 3
+deaths averted, sentinel | p_presump_tb | +0.37 | 4
+deaths averted, sentinel | rho_dep | -0.26 | 3
+deaths averted, sentinel | cfr_sev | +0.21 | 4
+inputs with |PRCC|>=0.2 whose raw decile means changed direction more than twice: [('extra, household', 'sens_clin', 0.63, 4), ('extra, household', 'sens_sym_hh', 0.56, 4), ('extra, household', 'rho_dep', -0.22, 4), ('extra, household', 'care_delay_median', -0.2, 6), ('extra, sentinel', 'p_soc', -0.62, 3), ('extra, sentinel', 'sens_clin', 0.53, 4), ('extra, sentinel', 's_sev', 0.43, 4), ('extra, sentinel', 'p_wu_sent', 0.42, 3), ('extra, sentinel', 'sens_stool', 0.34, 3), ('extra, sentinel', 'p_presump_tb', 0.34, 5), ('extra, sentinel', 'p_adm_sev', 0.27, 4), ('extra, sentinel', 'care_delay_median', -0.27, 4), ('extra, sentinel', 'rho_dep', -0.26, 3), ('extra, rounds', 'sens_clin', 0.58, 3), ('extra, rounds', 'cfr_untx', -0.36, 5), ('extra, rounds', 'sens_sym', 0.35, 5), ('extra, rounds', 'sens_stool', 0.25, 5), ('extra, rounds', 'rho_dep', -0.22, 3), ('extra, private', 'inc014', 0.55, 3), ('extra, private', 'p_soc', -0.24, 3), ('extra, private', 'p_adm_non', -0.24, 4), ('extra, private', 'share04_inc', 0.22, 3), ('per 1,000 screened, household', 'sens_sym_hh', 0.7, 3), ('per 1,000 screened, household', 'rho_dep', -0.3, 4), ('per 1,000 screened, household', 'inc014', 0.27, 4), ('per 1,000 screened, household', 'care_delay_median', -0.23, 7), ('per 1,000 screened, sentinel', 'share04_inc', 0.55, 3), ('per 1,000 screened, sentinel', 'p_soc', -0.52, 6), ('per 1,000 screened, sentinel', 'sens_clin', 0.43, 5), ('per 1,000 screened, sentinel', 's_sev', 0.35, 3), ('per 1,000 screened, sentinel', 'p_wu_sent', 0.34, 5), ('per 1,000 screened, sentinel', 'p_presump_tb', 0.26, 3), ('per 1,000 screened, sentinel', 'sens_stool', 0.22, 3), ('per 1,000 screened, sentinel', 'p_adm_sev', 0.21, 4), ('efficiency difference, sentinel minus household', 'p_ref_hh', -0.74, 3), ('efficiency difference, sentinel minus household', 'p_adm_non', 0.32, 3), ('efficiency difference, sentinel minus household', 'p_soc', -0.29, 4), ('efficiency difference, sentinel minus household', 'inc014', 0.24, 5), ('efficiency difference, sentinel minus household', 'sens_stool', -0.2, 3), ('deaths averted, household with preventive treatment', 'prev_contacts', 0.43, 3), ('deaths averted, household with preventive treatment', 'f_unrep', -0.36, 3), ('deaths averted, household with preventive treatment', 'spec_sym_hh', 0.3, 3), ('deaths averted, household with preventive treatment', 'cfr_untx', 0.26, 4), ('deaths averted, household with preventive treatment', 'p_ref_hh', 0.21, 3), ('deaths averted, sentinel', 'share04_inc', 0.64, 3), ('deaths averted, sentinel', 'p_soc', -0.64, 3), ('deaths averted, sentinel', 's_sev', 0.59, 3), ('deaths averted, sentinel', 'sens_clin', 0.56, 3), ('deaths averted, sentinel', 'care_delay_median', -0.45, 4), ('deaths averted, sentinel', 'p_wu_sent', 0.43, 3), ('deaths averted, sentinel', 'cfr_untx', 0.41, 4), ('deaths averted, sentinel', 'p_adm_sev', 0.39, 4), ('deaths averted, sentinel', 'sens_stool', 0.37, 3), ('deaths averted, sentinel', 'p_presump_tb', 0.37, 4), ('deaths averted, sentinel', 'rho_dep', -0.26, 3), ('deaths averted, sentinel', 'cfr_sev', 0.21, 4)]
+
+Partial residual check
+extra, household | c_hci | +0.92 | 0
+extra, household | prev_contacts | +0.92 | 0
+extra, household | f_unrep | -0.86 | 0
+extra, household | k_u5_contacts | +0.76 | 0
+extra, household | p_ref_hh | +0.68 | 0
+extra, household | sens_clin | +0.63 | 0
+extra, household | sens_sym_hh | +0.56 | 0
+extra, household | sens_stool | +0.24 | 2
+extra, household | rho_dep | -0.22 | 3
+extra, household | care_delay_median | -0.20 | 2
+extra, sentinel | inc014 | +0.90 | 0
+extra, sentinel | p_adm_non | +0.89 | 0
+extra, sentinel | f_unrep | -0.83 | 0
+extra, sentinel | share04_inc | +0.64 | 0
+extra, sentinel | p_soc | -0.62 | 1
+extra, sentinel | sens_clin | +0.53 | 1
+extra, sentinel | s_sev | +0.43 | 1
+extra, sentinel | p_wu_sent | +0.42 | 2
+extra, sentinel | sens_stool | +0.34 | 2
+extra, sentinel | p_presump_tb | +0.34 | 3
+extra, sentinel | p_adm_sev | +0.27 | 1
+extra, sentinel | care_delay_median | -0.27 | 1
+extra, sentinel | rho_dep | -0.26 | 2
+extra, rounds | f_unrep | -0.92 | 0
+extra, rounds | inc014 | +0.91 | 0
+extra, rounds | c_chw | +0.79 | 0
+extra, rounds | p_ref | +0.79 | 0
+extra, rounds | share04_inc | +0.65 | 0
+extra, rounds | sens_clin | +0.58 | 0
+extra, rounds | cfr_untx | -0.36 | 2
+extra, rounds | sens_sym | +0.35 | 2
+extra, rounds | sens_stool | +0.25 | 0
+extra, rounds | rho_dep | -0.22 | 1
+extra, private | f_unrep | +0.81 | 0
+extra, private | ppm_mult | +0.77 | 0
+extra, private | inc014 | +0.55 | 1
+extra, private | p_private | +0.36 | 2
+extra, private | p_soc | -0.24 | 4
+extra, private | p_adm_non | -0.24 | 3
+extra, private | share04_inc | +0.22 | 4
+per 1,000 screened, household | prev_contacts | +0.96 | 0
+per 1,000 screened, household | f_unrep | -0.93 | 0
+per 1,000 screened, household | p_ref_hh | +0.81 | 0
+per 1,000 screened, household | sens_clin | +0.74 | 0
+per 1,000 screened, household | sens_sym_hh | +0.70 | 0
+per 1,000 screened, household | sens_stool | +0.35 | 2
+per 1,000 screened, household | rho_dep | -0.30 | 3
+per 1,000 screened, household | inc014 | +0.27 | 3
+per 1,000 screened, household | care_delay_median | -0.23 | 1
+per 1,000 screened, sentinel | adm_rate | -0.94 | 0
+per 1,000 screened, sentinel | inc014 | +0.84 | 0
+per 1,000 screened, sentinel | p_adm_non | +0.82 | 0
+per 1,000 screened, sentinel | f_unrep | -0.73 | 0
+per 1,000 screened, sentinel | share04_inc | +0.55 | 0
+per 1,000 screened, sentinel | p_soc | -0.52 | 1
+per 1,000 screened, sentinel | sens_clin | +0.43 | 2
+per 1,000 screened, sentinel | s_sev | +0.35 | 1
+per 1,000 screened, sentinel | p_wu_sent | +0.34 | 1
+per 1,000 screened, sentinel | p_presump_tb | +0.26 | 2
+per 1,000 screened, sentinel | rho_dep | -0.24 | 3
+per 1,000 screened, sentinel | sens_stool | +0.22 | 2
+per 1,000 screened, sentinel | p_adm_sev | +0.21 | 2
+efficiency difference, sentinel minus household | prev_contacts | -0.94 | 0
+efficiency difference, sentinel minus household | f_unrep | +0.85 | 0
+efficiency difference, sentinel minus household | p_ref_hh | -0.74 | 0
+efficiency difference, sentinel minus household | adm_rate | -0.66 | 1
+efficiency difference, sentinel minus household | sens_sym_hh | -0.62 | 0
+efficiency difference, sentinel minus household | sens_clin | -0.60 | 1
+efficiency difference, sentinel minus household | p_adm_non | +0.32 | 3
+efficiency difference, sentinel minus household | p_soc | -0.29 | 2
+efficiency difference, sentinel minus household | inc014 | +0.24 | 4
+efficiency difference, sentinel minus household | sens_stool | -0.20 | 3
+deaths averted, household with preventive treatment | c_hci | +0.71 | 0
+deaths averted, household with preventive treatment | k_u5_contacts | +0.44 | 0
+deaths averted, household with preventive treatment | prev_contacts | +0.43 | 0
+deaths averted, household with preventive treatment | f_unrep | -0.36 | 1
+deaths averted, household with preventive treatment | spec_sym_hh | +0.30 | 2
+deaths averted, household with preventive treatment | cfr_untx | +0.26 | 2
+deaths averted, household with preventive treatment | p_ref_hh | +0.21 | 2
+deaths averted, sentinel | inc014 | +0.90 | 0
+deaths averted, sentinel | p_adm_non | +0.86 | 0
+deaths averted, sentinel | share04_inc | +0.64 | 0
+deaths averted, sentinel | p_soc | -0.64 | 1
+deaths averted, sentinel | s_sev | +0.59 | 0
+deaths averted, sentinel | f_unrep | -0.58 | 0
+deaths averted, sentinel | sens_clin | +0.56 | 1
+deaths averted, sentinel | care_delay_median | -0.45 | 1
+deaths averted, sentinel | p_wu_sent | +0.43 | 0
+deaths averted, sentinel | cfr_untx | +0.41 | 1
+deaths averted, sentinel | p_adm_sev | +0.39 | 0
+deaths averted, sentinel | sens_stool | +0.37 | 2
+deaths averted, sentinel | p_presump_tb | +0.37 | 3
+deaths averted, sentinel | rho_dep | -0.26 | 4
+deaths averted, sentinel | cfr_sev | +0.21 | 5
+94 input-outcome pairs checked on partial residuals; pairs with more than 2 direction changes: [('extra, household', 'rho_dep', -0.22, 3), ('extra, sentinel', 'p_presump_tb', 0.34, 3), ('extra, private', 'p_soc', -0.24, 4), ('extra, private', 'p_adm_non', -0.24, 3), ('extra, private', 'share04_inc', 0.22, 4), ('per 1,000 screened, household', 'rho_dep', -0.3, 3), ('per 1,000 screened, household', 'inc014', 0.27, 3), ('per 1,000 screened, sentinel', 'rho_dep', -0.24, 3), ('efficiency difference, sentinel minus household', 'p_adm_non', 0.32, 3), ('efficiency difference, sentinel minus household', 'inc014', 0.24, 4), ('efficiency difference, sentinel minus household', 'sens_stool', -0.2, 3), ('deaths averted, sentinel', 'p_presump_tb', 0.37, 3), ('deaths averted, sentinel', 'rho_dep', -0.26, 4), ('deaths averted, sentinel', 'cfr_sev', 0.21, 5)]

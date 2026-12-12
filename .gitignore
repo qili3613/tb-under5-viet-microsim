@@ -1,0 +1,12 @@
+__pycache__/
+results/*.json
+!results/summary.json
+!results/reach.json
+!results/alternatives_medians_ranks.json
+!results/unreported_treatment_curve.json
+!results/prcc_full_clin1.json
+!results/costs_*.json
+!results/fp_harms_*.json
+!results/structural_scenarios.json
+!results/targeting_scenarios.json
+results/figures/*_preview.png
